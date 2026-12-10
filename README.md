@@ -4,7 +4,11 @@ My personal realtime voice AI assistant. Ask a question out loud in the browser,
 
 ## 🎥 Demo
 
-[![Watch the demo](docs/demo-preview.jpg)](docs/demo.mp4)
+
+
+https://github.com/user-attachments/assets/8d5d4a13-fc82-47e0-b4cf-2669a139d87a
+
+
 
 ▶️ **[Click here to watch the demo video](docs/demo.mp4)** (45 seconds, with sound)
 
